@@ -1,41 +1,116 @@
-doc "Awesome Name" {
+doc "Awesome Thailand Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Thailand, covering official tourism boards, digital arrival passes, rail networks, regional guides, and marine conservation sites.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Thailand is a vibrant Southeast Asian destination renowned for its ornate Buddhist temples, bustling street markets, tropical island archipelagos, and northern mountain highlands. This list is intended for cultural travelers, island-hopping tourists, digital nomads, and culinary explorers.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government entry portals, tourism boards, visa requirements, and weather tracking.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Tourism Authority of Thailand (TAT - Amazing Thailand)](https://www.tourismthailand.org/) - Official national tourism board portal featuring regional destination highlights, cultural itineraries, and travel guides.
+    | - [Thailand Immigration Bureau](https://www.immigration.go.th/) - Official government portal for visa regulations, electronic travel authorization (ETA), and border entry rules.
+    | - [Thai Meteorological Department (TMD)](https://www.tmd.go.th/en) - Official national meteorological agency providing weather forecasts, seasonal monsoon updates, and regional climate tracking.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation & Rail" {
+    | Navigating national railway networks, high-speed rail lines, domestic aviation, and ferry services.
+    |
+    | - [State Railway of Thailand (SRT)](https://www.railway.co.th/) - Official national railway operator managing intercity train routes connecting Bangkok with Chiang Mai, Surat Thani, and border regions.
+    | - [Thai Airways International](https://www.thaiairways.com/) - National flag carrier operating international flights and domestic connections through Suvarnabhumi Airport (BKK).
+    | - [AirAsia Thailand](https://www.airasia.com/) - Major domestic low-cost airline providing frequent regional connections across Thai airports and island hubs.
+    | - [Lomprayah High Speed Ferries](https://www.lomprayah.com/) - Premier catamaran ferry service connecting mainland Surat Thani and Chumphon with Koh Samui, Koh Phangan, and Koh Tao.
+  }
+
+  section "Destinations & Regions" {
+    section "Bangkok & Central Thailand" {
+      | - [Bangkok Metropolitan Administration Tourism Portal](https://www.tourismthailand.org/) - Official visitor guide for exploring the Grand Palace, Wat Arun, historic temples, and floating markets.
+      | - [Bangkok Mass Transit System (BTS Skytrain)](https://www.bts.co.th/) - Official rapid transit operator guide for navigating Bangkok's elevated rail network.
+    }
+
+    section "Chiang Mai & Northern Highlands" {
+      | - [Chiang Mai Tourism Organization](https://www.tourismthailand.org/) - Official regional portal for exploring Old Town temples, night bazaars, Doi Suthep, and surrounding mountain trekking reserves.
+    }
+
+    section "Phuket & Andaman Coast" {
+      | - [Phuket Provincial Tourism Office](https://www.tourismthailand.org/) - Official visitor guide for Patong, Old Phuket Town, and Andaman Sea island-hopping excursions.
+      | - [Similan Islands National Park Portal](https://portal.dnp.go.th/) - Official Department of National Parks guide for premier diving and marine conservation sites in the Andaman Sea.
+    }
+
+    section "Samui & Gulf Islands" {
+      | - [Tourism Thailand - Gulf Islands Guide](https://www.tourismthailand.org/) - Official regional hub for exploring Koh Samui beach resorts, Koh Phangan full moon heritage, and Koh Tao scuba diving sites.
     }
   }
 
+  section "Digital Nomad & Remote Work" {
+    | Resources for long-term travelers and remote professionals taking advantage of Thailand's Destination Thailand Visa (DTV) and remote work programs.
+    |
+    | - [Thailand Destination Thailand Visa (DTV) Portal (MFA)](https://www.mfa.go.th/) - Official government consular portal detailing long-term remote work visa requirements, digital nomad eligibility, and permitted stay lengths.
+    | - [Punspace Chiang Mai Coworking](https://www.punspace.com/) - Popular community workspace and hub for remote professionals located in Chiang Mai.
+  }
+
+  section "Safety & Emergency Services" {
+    | Practical advice on tourist police assistance, medical emergency lines, and local safety rules.
+    |
+    | - [Thailand Tourist Police (Dial 1155)](https://www.touristpolice.go.th/) - Dedicated 24-hour police division offering multi-language assistance, safety patrols, and support for international visitors.
+    | - [General Emergency Hotline (Police 191 / Medical Ambulance 1669)](https://www.bangkok.com/) - Direct national emergency dispatch numbers operational across all Thai provinces.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-germany-travel](https://github.com/awelist/awesome-germany-travel)
+    | - [awesome-greece-travel](https://github.com/awelist/awesome-greece-travel)
+    | - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
+    | - [awesome-iceland-travel](https://github.com/awelist/awesome-iceland-travel)
+    | - [awesome-india-travel](https://github.com/awelist/awesome-india-travel)
+    | - [awesome-indonesia-travel](https://github.com/awelist/awesome-indonesia-travel)
+    | - [awesome-ireland-travel](https://github.com/awelist/awesome-ireland-travel)
+    | - [awesome-italy-travel](https://github.com/awelist/awesome-italy-travel)
+    | - [awesome-japan-travel](https://github.com/awelist/awesome-japan-travel)
+    | - [awesome-kenya-travel](https://github.com/awelist/awesome-kenya-travel)
+    | - [awesome-malaysia-travel](https://github.com/awelist/awesome-malaysia-travel)
+    | - [awesome-mexico-travel](https://github.com/awelist/awesome-mexico-travel)
+    | - [awesome-morocco-travel](https://github.com/awelist/awesome-morocco-travel)
+    | - [awesome-netherlands-travel](https://github.com/awelist/awesome-netherlands-travel)
+    | - [awesome-new-zealand-travel](https://github.com/awelist/awesome-new-zealand-travel)
+    | - [awesome-norway-travel](https://github.com/awelist/awesome-norway-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-philippines-travel](https://github.com/awelist/awesome-philippines-travel)
+    | - [awesome-poland-travel](https://github.com/awelist/awesome-poland-travel)
+    | - [awesome-portugal-travel](https://github.com/awelist/awesome-portugal-travel)
+    | - [awesome-romania-travel](https://github.com/awelist/awesome-romania-travel)
+    | - [awesome-serbia-travel](https://github.com/awelist/awesome-serbia-travel)
+    | - [awesome-singapore-travel](https://github.com/awelist/awesome-singapore-travel)
+    | - [awesome-south-africa-travel](https://github.com/awelist/awesome-south-africa-travel)
+    | - [awesome-south-korea-travel](https://github.com/awelist/awesome-south-korea-travel)
+    | - [awesome-spain-travel](https://github.com/awelist/awesome-spain-travel)
+    | - [awesome-sweden-travel](https://github.com/awelist/awesome-sweden-travel)
+    | - [awesome-switzerland-travel](https://github.com/awelist/awesome-switzerland-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +121,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
