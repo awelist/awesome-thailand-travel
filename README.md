@@ -1,32 +1,29 @@
-# Awesome Thailand Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
+# Awesome Thailand Travel
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Official & Planning](#official-planning)
+- [Transportation & Rail](#transportation-rail)
+- [Destinations & Regions](#destinations-regions)
+  - [Bangkok & Central Thailand](#bangkok-central-thailand)
+  - [Chiang Mai & Northern Highlands](#chiang-mai-northern-highlands)
+  - [Phuket & Andaman Coast](#phuket-andaman-coast)
+  - [Samui & Gulf Islands](#samui-gulf-islands)
+- [Digital Nomad & Remote Work](#digital-nomad-remote-work)
+- [Safety & Emergency Services](#safety-emergency-services)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for traveling in Thailand, covering official tourism boards, digital arrival passes, rail networks, regional guides, and marine conservation sites.
 
 Thailand is a vibrant Southeast Asian destination renowned for its ornate Buddhist temples, bustling street markets, tropical island archipelagos, and northern mountain highlands. This list is intended for cultural travelers, island-hopping tourists, digital nomads, and culinary explorers.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official & Planning](#official--planning)
-- [Transportation & Rail](#transportation--rail)
-- [Destinations & Regions](#destinations--regions)
-  - [Bangkok & Central Thailand](#bangkok--central-thailand)
-  - [Chiang Mai & Northern Highlands](#chiang-mai--northern-highlands)
-  - [Phuket & Andaman Coast](#phuket--andaman-coast)
-  - [Samui & Gulf Islands](#samui--gulf-islands)
-- [Digital Nomad & Remote Work](#digital-nomad--remote-work)
-- [Safety & Emergency Services](#safety--emergency-services)
-- [Related Awesome Lists](#related-awesome-lists)
-- [Contribute](#contribute)
-- [License](#license)
 
 ## Official & Planning
 
@@ -123,7 +120,7 @@ Practical advice on tourist police assistance, medical emergency lines, and loca
 - [awesome-sweden-travel](https://github.com/awelist/awesome-sweden-travel)
 - [awesome-switzerland-travel](https://github.com/awelist/awesome-switzerland-travel)
 - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
